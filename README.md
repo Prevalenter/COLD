@@ -1,5 +1,5 @@
-# DexMend
+# COLD
 
-Project page of "DexMend: Correcting Reinforcement-Learned Dexterous Trajectories with Large Language Models and Human Feedback".
+Project page of "COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback".
 
-Static site: open `index.html`, or serve the folder with `python -m http.server`.
+Live at https://prevalenter.github.io/COLD/. To view it locally, open `index.html`, or serve the folder with `python -m http.server`.
