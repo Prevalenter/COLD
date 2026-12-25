@@ -38,11 +38,15 @@ section p{margin:12px auto;max-width:800px;text-align:justify}#simulation p,#rea
 <section id="results"><h2>Results</h2><div class="wide"><img src="media/rotation.png" alt="Unwanted leg rotation by version, and leg rotation during the twist for versions 5 to 7."></div>
 <p>Left: how far the hand turned the leg by accident while letting go, for every analyzed run. Right: how far the leg turned while twisting. Open circles are other completed runs.</p></section>
 <section id="limitations"><h2>Limitations</h2><p>This is one task, one object and one operator. The final version has one complete run so far, so it shows feasibility and not reliability. There is no controlled comparison with retraining or manual editing yet.</p></section>
-<section id="bibtex"><h2>BibTeX</h2><pre>@misc{cold2026,
-  title  = {{COLD}: Correcting Open-Loop Dexterous Trajectories from
-            Reinforcement Learning with {LLMs} and Human Feedback},
-  author = {Liu, Xing and Wan, Jun and Liu, Haochen and Zou, Zhenyu and Dong, Yunlong},
-  year   = {2026}
+<section id="bibtex"><h2>BibTeX</h2><pre>@misc{liu2026cold,
+  title         = {{COLD}: Correcting Open-Loop Dexterous Trajectories from
+                   Reinforcement Learning with {LLMs} and Human Feedback},
+  author        = {Liu, Xing and Wan, Jun and Liu, Haochen and Zou, Zhenyu and Dong, Yunlong},
+  year          = {2026},
+  eprint        = {2612.41132},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2612.41132}
 }</pre></section></main>
 <footer>COLD, 2026.<br><small>Page layout inspired by <a href="https://nerfies.github.io/">Nerfies</a>.</small></footer>
 <script>const all=document.querySelectorAll('video[data-auto]');if(matchMedia('(prefers-reduced-motion:reduce)').matches)all.forEach(v=>v.controls=true);else{const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()),{threshold:.25});all.forEach(v=>io.observe(v))}const film=document.querySelector('.film video'),btn=document.querySelector('.film button');film.controls=false;btn.hidden=false;const start=()=>{if(film.controls)return;film.controls=true;btn.hidden=true;film.play()};btn.onclick=start;film.onclick=start;const tabs=[...document.querySelectorAll('.tabs button')],pick=i=>tabs.forEach((b,k)=>{const on=k===i;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).classList.toggle('on',on);if(on)b.focus({preventScroll:true})});tabs.forEach((b,i)=>{b.onclick=()=>pick(i);b.onkeydown=e=>{const n={ArrowRight:(i+1)%7,ArrowLeft:(i+6)%7,Home:0,End:6}[e.key];if(n!==undefined){e.preventDefault();pick(n)}}})</script></body></html>
